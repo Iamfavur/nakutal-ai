@@ -1,0 +1,7 @@
+/* src/index.css */
+@import "tailwindcss";
+
+body {
+  background-color: #ffffff; /* Crisp white background */
+  color: #0f172a; /* Slate 900 text */
+}
