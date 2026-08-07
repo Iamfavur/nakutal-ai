@@ -104,7 +104,7 @@ const App = () => {
             <form id="waitlist" onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md">
               {submitted ? (
                 <div className="w-full p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-bold flex items-center gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" /> You are on the priority waitlist!
+                  <CheckCircle2 className="w-5 h-5 text-emerald-600" /> Our team will reach out shortly!
                 </div>
               ) : (
                 <>
@@ -391,7 +391,7 @@ const App = () => {
           </p>
 
           <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-xl font-bold text-base shadow-lg shadow-blue-600/30 transition-all inline-flex items-center gap-2 mb-16">
-            Join the Waitlist Now <ArrowRight className="w-5 h-5" />
+            Request Early Access Now <ArrowRight className="w-5 h-5" />
           </button>
 
           <div className="border-t border-slate-800 pt-8 text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
